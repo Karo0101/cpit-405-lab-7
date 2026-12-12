@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPIT-405 Lab 7 - Unsplash Image Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Unsplash Image Search</h1>
+      <p>Search photos using XHR, Fetch (Promises), or Fetch (Async/Await)</p>
+    </header>
+
+    <section class="controls">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search for images (e.g., mountains, cats, space)..."
+        aria-label="Search query"
+      />
+      <div class="buttons">
+        <button id="xhr-btn" type="button">Search using XHR</button>
+        <button id="fetch-btn" type="button">Search using Fetch (Promises)</button>
+        <button id="async-btn" type="button">Search using Async/Await</button>
+      </div>
+    </section>
+
+    <p id="status-message" class="status"></p>
+    <section id="results-grid" class="grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
